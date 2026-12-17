@@ -1,95 +1,299 @@
 {
-  "source": "Local Playwright test results; fixture only",
-  "executedAt": "2026-12-17T20:21:21.154Z",
-  "elapsedMs": 9455.456,
-  "primaryBrowser": "Chromium-system",
+  "source": "GitHub Actions Playwright test results; fixture only",
+  "executedAt": "2026-12-17T20:23:58.800Z",
+  "elapsedMs": 28167.07,
+  "primaryBrowser": "Chromium",
   "browsers": {
-    "Chromium-system": {
+    "Chromium": {
       "engine": {
-        "version": "158.0.8127.0",
-        "node": "v24.24.0"
+        "version": "160.0.8195.19",
+        "node": "v22.24.0"
       },
       "checks": [
         {
           "name": "QC-01 before · ошибка пустой формы",
           "status": "passed",
-          "durationMs": 1591
+          "durationMs": 589
         },
         {
           "name": "QC-02 before · ссылка на памятку и HTTP",
           "status": "passed",
-          "durationMs": 1499
+          "durationMs": 629
         },
         {
           "name": "QC-03 before · ошибка JavaScript при расчёте",
           "status": "passed",
-          "durationMs": 1747
+          "durationMs": 391
         },
         {
           "name": "QC-04 before · имя кнопки и клавиатура",
           "status": "passed",
-          "durationMs": 797
+          "durationMs": 401
         },
         {
           "name": "QC-05 before · ширина 390 px",
           "status": "passed",
-          "durationMs": 493
+          "durationMs": 286
         },
         {
           "name": "QC-06 before · состояние демовхода при навигации",
           "status": "passed",
-          "durationMs": 950
+          "durationMs": 538
         },
         {
           "name": "QC-01 after · ошибка пустой формы",
           "status": "passed",
-          "durationMs": 734
+          "durationMs": 340
         },
         {
           "name": "QC-02 after · ссылка на памятку и HTTP",
           "status": "passed",
-          "durationMs": 844
+          "durationMs": 526
         },
         {
           "name": "QC-03 after · ошибка JavaScript при расчёте",
           "status": "passed",
-          "durationMs": 436
+          "durationMs": 348
         },
         {
           "name": "QC-04 after · имя кнопки и клавиатура",
           "status": "passed",
-          "durationMs": 901
+          "durationMs": 387
         },
         {
           "name": "QC-05 after · ширина 390 px",
           "status": "passed",
-          "durationMs": 661
+          "durationMs": 231
         },
         {
           "name": "QC-06 after · состояние демовхода при навигации",
           "status": "passed",
-          "durationMs": 2075
+          "durationMs": 523
         },
         {
           "name": "FLOW-01 after · весь путь бронирования и сброс",
           "status": "passed",
-          "durationMs": 1994
+          "durationMs": 450
         },
         {
           "name": "FLOW-02 after · неправильный код, смена версии и перезагрузка",
           "status": "passed",
-          "durationMs": 2344
+          "durationMs": 667
         },
         {
           "name": "A11Y after · axe WCAG 2.2 A/AA и клавиатурный переход",
           "status": "passed",
-          "durationMs": 1367
+          "durationMs": 740
         }
       ],
       "consoleErrorBefore": [
         {
           "name": "TypeError",
           "text": "Cannot read properties of undefined (reading 'toLocaleString')"
+        }
+      ],
+      "mobileBefore": {
+        "widthPx": 390,
+        "overflowPx": 207
+      },
+      "mobileAfter": {
+        "widthPx": 390,
+        "overflowPx": 0
+      },
+      "accessibility": {
+        "passes": 28,
+        "violations": [],
+        "incomplete": []
+      }
+    },
+    "Firefox": {
+      "engine": {
+        "version": "162.0",
+        "node": "v22.24.0"
+      },
+      "checks": [
+        {
+          "name": "QC-01 before · ошибка пустой формы",
+          "status": "passed",
+          "durationMs": 2254
+        },
+        {
+          "name": "QC-02 before · ссылка на памятку и HTTP",
+          "status": "passed",
+          "durationMs": 1975
+        },
+        {
+          "name": "QC-03 before · ошибка JavaScript при расчёте",
+          "status": "passed",
+          "durationMs": 753
+        },
+        {
+          "name": "QC-04 before · имя кнопки и клавиатура",
+          "status": "passed",
+          "durationMs": 630
+        },
+        {
+          "name": "QC-05 before · ширина 390 px",
+          "status": "passed",
+          "durationMs": 608
+        },
+        {
+          "name": "QC-06 before · состояние демовхода при навигации",
+          "status": "passed",
+          "durationMs": 956
+        },
+        {
+          "name": "QC-01 after · ошибка пустой формы",
+          "status": "passed",
+          "durationMs": 640
+        },
+        {
+          "name": "QC-02 after · ссылка на памятку и HTTP",
+          "status": "passed",
+          "durationMs": 858
+        },
+        {
+          "name": "QC-03 after · ошибка JavaScript при расчёте",
+          "status": "passed",
+          "durationMs": 602
+        },
+        {
+          "name": "QC-04 after · имя кнопки и клавиатура",
+          "status": "passed",
+          "durationMs": 635
+        },
+        {
+          "name": "QC-05 after · ширина 390 px",
+          "status": "passed",
+          "durationMs": 557
+        },
+        {
+          "name": "QC-06 after · состояние демовхода при навигации",
+          "status": "passed",
+          "durationMs": 972
+        },
+        {
+          "name": "FLOW-01 after · весь путь бронирования и сброс",
+          "status": "passed",
+          "durationMs": 930
+        },
+        {
+          "name": "FLOW-02 after · неправильный код, смена версии и перезагрузка",
+          "status": "passed",
+          "durationMs": 1485
+        },
+        {
+          "name": "A11Y after · axe WCAG 2.2 A/AA и клавиатурный переход",
+          "status": "passed",
+          "durationMs": 1456
+        }
+      ],
+      "consoleErrorBefore": [
+        {
+          "name": "TypeError",
+          "text": "can't access property \"toLocaleString\", table[2] is undefined"
+        }
+      ],
+      "mobileBefore": {
+        "widthPx": 390,
+        "overflowPx": 207
+      },
+      "mobileAfter": {
+        "widthPx": 390,
+        "overflowPx": 0
+      },
+      "accessibility": {
+        "passes": 28,
+        "violations": [],
+        "incomplete": []
+      }
+    },
+    "WebKit": {
+      "engine": {
+        "version": "27.2",
+        "node": "v22.24.0"
+      },
+      "checks": [
+        {
+          "name": "QC-01 before · ошибка пустой формы",
+          "status": "passed",
+          "durationMs": 6826
+        },
+        {
+          "name": "QC-02 before · ссылка на памятку и HTTP",
+          "status": "passed",
+          "durationMs": 6887
+        },
+        {
+          "name": "QC-03 before · ошибка JavaScript при расчёте",
+          "status": "passed",
+          "durationMs": 893
+        },
+        {
+          "name": "QC-04 before · имя кнопки и клавиатура",
+          "status": "passed",
+          "durationMs": 856
+        },
+        {
+          "name": "QC-05 before · ширина 390 px",
+          "status": "passed",
+          "durationMs": 696
+        },
+        {
+          "name": "QC-06 before · состояние демовхода при навигации",
+          "status": "passed",
+          "durationMs": 1335
+        },
+        {
+          "name": "QC-01 after · ошибка пустой формы",
+          "status": "passed",
+          "durationMs": 948
+        },
+        {
+          "name": "QC-02 after · ссылка на памятку и HTTP",
+          "status": "passed",
+          "durationMs": 1203
+        },
+        {
+          "name": "QC-03 after · ошибка JavaScript при расчёте",
+          "status": "passed",
+          "durationMs": 872
+        },
+        {
+          "name": "QC-04 after · имя кнопки и клавиатура",
+          "status": "passed",
+          "durationMs": 937
+        },
+        {
+          "name": "QC-05 after · ширина 390 px",
+          "status": "passed",
+          "durationMs": 587
+        },
+        {
+          "name": "QC-06 after · состояние демовхода при навигации",
+          "status": "passed",
+          "durationMs": 1251
+        },
+        {
+          "name": "FLOW-01 after · весь путь бронирования и сброс",
+          "status": "passed",
+          "durationMs": 1119
+        },
+        {
+          "name": "FLOW-02 after · неправильный код, смена версии и перезагрузка",
+          "status": "passed",
+          "durationMs": 1488
+        },
+        {
+          "name": "A11Y after · axe WCAG 2.2 A/AA и клавиатурный переход",
+          "status": "passed",
+          "durationMs": 1324
+        }
+      ],
+      "consoleErrorBefore": [
+        {
+          "name": "TypeError",
+          "text": "undefined is not an object (evaluating 'table[2].toLocaleString')"
         }
       ],
       "mobileBefore": {
@@ -172,5 +376,14 @@
       "before": "Стенд потерял состояние входа.",
       "after": "Демо-вход сохранён. Кнопка «Выйти» возвращает форму."
     }
-  ]
+  ],
+  "provenance": {
+    "provider": "GitHub Actions",
+    "repository": "s1lmn/qualitycheck",
+    "runId": "50149296379",
+    "headSha": "d2fe307ebf147df882a2a81ea30d4779d223901c",
+    "runUrl": "https://github.com/s1lmn/qualitycheck/actions/runs/50149296379",
+    "artifactId": "17161147458",
+    "archiveSha256": "42a15503a9307b42b024392abc9532fc8647e5e2fb25bde5b6285eff8569650a"
+  }
 }

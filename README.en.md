@@ -27,9 +27,9 @@ No accounts, payments, real email addresses or uploads are needed. The sign-in a
 | QC-06 | Demo login state, navigation and logout |
 | FLOW + A11Y | Valid reservation, invalid code, reload/reset and an axe scan |
 
-**Observed local run:** 15/15 checks passed in Chromium, including reproduction and recheck of all six seeded defects. See [the dated HTML snapshot](docs/evidence/index.html) and [machine-readable results](docs/evidence/results.json). Passing a baseline assertion means the defect was reproduced, not that the baseline is healthy.
+**Verified CI run:** 45/45 checks, 15 each in Chromium, Firefox and WebKit, with no skipped checks or retries. All six seeded defects were reproduced and rechecked in every engine. [Full HTML matrix](https://s1lmn.github.io/qualitycheck/evidence/) · [JSON](https://s1lmn.github.io/qualitycheck/evidence/results.json) · [GitHub Actions #50149296379](https://github.com/s1lmn/qualitycheck/actions/runs/50149296379). The screenshots come from Chromium in that same run. Passing a baseline assertion means the defect was reproduced, not that the baseline is healthy.
 
-The included [GitHub Actions workflow](https://github.com/s1lmn/qualitycheck/actions) runs the same matrix on Chromium, Firefox and WebKit. Check the actual run to confirm engines and outcomes. Responsive tests emulate viewport widths, not physical phones. Automated axe tests are not a full accessibility evaluation. This is a sample project, not a production deployment, a security test, or a claim about a client's business results.
+Responsive tests emulate viewport widths, not physical phones. Automated axe tests are not a full accessibility evaluation. This is a sample project, not a production deployment, a security test, or a claim about a client's business results.
 
 ## Run locally
 
