@@ -1,0 +1,176 @@
+{
+  "source": "Local Playwright test results; fixture only",
+  "executedAt": "2026-12-17T20:21:21.154Z",
+  "elapsedMs": 9455.456,
+  "primaryBrowser": "Chromium-system",
+  "browsers": {
+    "Chromium-system": {
+      "engine": {
+        "version": "158.0.8127.0",
+        "node": "v24.24.0"
+      },
+      "checks": [
+        {
+          "name": "QC-01 before · ошибка пустой формы",
+          "status": "passed",
+          "durationMs": 1591
+        },
+        {
+          "name": "QC-02 before · ссылка на памятку и HTTP",
+          "status": "passed",
+          "durationMs": 1499
+        },
+        {
+          "name": "QC-03 before · ошибка JavaScript при расчёте",
+          "status": "passed",
+          "durationMs": 1747
+        },
+        {
+          "name": "QC-04 before · имя кнопки и клавиатура",
+          "status": "passed",
+          "durationMs": 797
+        },
+        {
+          "name": "QC-05 before · ширина 390 px",
+          "status": "passed",
+          "durationMs": 493
+        },
+        {
+          "name": "QC-06 before · состояние демовхода при навигации",
+          "status": "passed",
+          "durationMs": 950
+        },
+        {
+          "name": "QC-01 after · ошибка пустой формы",
+          "status": "passed",
+          "durationMs": 734
+        },
+        {
+          "name": "QC-02 after · ссылка на памятку и HTTP",
+          "status": "passed",
+          "durationMs": 844
+        },
+        {
+          "name": "QC-03 after · ошибка JavaScript при расчёте",
+          "status": "passed",
+          "durationMs": 436
+        },
+        {
+          "name": "QC-04 after · имя кнопки и клавиатура",
+          "status": "passed",
+          "durationMs": 901
+        },
+        {
+          "name": "QC-05 after · ширина 390 px",
+          "status": "passed",
+          "durationMs": 661
+        },
+        {
+          "name": "QC-06 after · состояние демовхода при навигации",
+          "status": "passed",
+          "durationMs": 2075
+        },
+        {
+          "name": "FLOW-01 after · весь путь бронирования и сброс",
+          "status": "passed",
+          "durationMs": 1994
+        },
+        {
+          "name": "FLOW-02 after · неправильный код, смена версии и перезагрузка",
+          "status": "passed",
+          "durationMs": 2344
+        },
+        {
+          "name": "A11Y after · axe WCAG 2.2 A/AA и клавиатурный переход",
+          "status": "passed",
+          "durationMs": 1367
+        }
+      ],
+      "consoleErrorBefore": [
+        {
+          "name": "TypeError",
+          "text": "Cannot read properties of undefined (reading 'toLocaleString')"
+        }
+      ],
+      "mobileBefore": {
+        "widthPx": 390,
+        "overflowPx": 207
+      },
+      "mobileAfter": {
+        "widthPx": 390,
+        "overflowPx": 0
+      },
+      "accessibility": {
+        "passes": 28,
+        "violations": [],
+        "incomplete": []
+      }
+    }
+  },
+  "screenshots": {
+    "QC-01-before": "../artifacts/QC-01-before.png",
+    "QC-02-before": "../artifacts/QC-02-before.png",
+    "QC-03-before": "../artifacts/QC-03-before.png",
+    "QC-04-before": "../artifacts/QC-04-before.png",
+    "QC-05-before": "../artifacts/QC-05-before.png",
+    "QC-06-before": "../artifacts/QC-06-before.png",
+    "QC-01-after": "../artifacts/QC-01-after.png",
+    "QC-02-after": "../artifacts/QC-02-after.png",
+    "QC-03-after": "../artifacts/QC-03-after.png",
+    "QC-04-after": "../artifacts/QC-04-after.png",
+    "QC-05-after": "../artifacts/QC-05-after.png",
+    "QC-06-after": "../artifacts/QC-06-after.png",
+    "desktop-fixed": "../artifacts/desktop-fixed.png",
+    "mobile-fixed": "../artifacts/mobile-fixed.png"
+  },
+  "defects": [
+    {
+      "id": "QC-01",
+      "rank": "P1",
+      "title": "Нет объяснений под полями",
+      "action": "В «Прокате» нажать «Забронировать комплект», оставив поля пустыми.",
+      "before": "Видно «Заявка не создана», но причины не показаны.",
+      "after": "Сообщения под обоими полями; фокус на выборе дня."
+    },
+    {
+      "id": "QC-02",
+      "rank": "P2",
+      "title": "Памятка недоступна",
+      "action": "В блоке «Справка по выдаче» нажать «Проверить ссылку». После правки открыть саму памятку.",
+      "before": "HEAD к локальной странице ответил 404.",
+      "after": "HEAD ответил 200, ссылка открыла страницу «Памятка по выдаче»."
+    },
+    {
+      "id": "QC-03",
+      "rank": "P1",
+      "title": "Не рассчитывается цена за два дня",
+      "action": "В блоке стоимости нажать «Посчитать на 2 дня».",
+      "before": "Playwright зафиксировал TypeError; интерфейс оставил прежнюю цену.",
+      "after": "Показано «2 дня · 3 600 ₽»; новых исключений нет."
+    },
+    {
+      "id": "QC-04",
+      "rank": "P2",
+      "title": "У кнопки помощи нет доступного имени",
+      "action": "Найти кнопку со знаком вопроса в «Нужна помощь?». Проверить семантику и нажать Enter/Пробел после исправления.",
+      "before": "Кнопка видна, но её доступное имя пустое.",
+      "after": "Имя соответствует действию, Enter раскрывает, Пробел закрывает."
+    },
+    {
+      "id": "QC-05",
+      "rank": "P1",
+      "title": "Форма шире мобильного экрана",
+      "action": "Выставить ширину 390 px и открыть «Прокат».",
+      "before": "Правая часть стенда выходит за экран.",
+      "after": "При ширине 390 и 320 px горизонтального переполнения нет."
+    },
+    {
+      "id": "QC-06",
+      "rank": "P2",
+      "title": "Вход пропадает после навигации",
+      "action": "В «Кабинете» ввести DEMO и нажать «Войти в кабинет». Перейти в «Прокат», вернуться в «Кабинет».",
+      "before": "Стенд потерял состояние входа.",
+      "after": "Демо-вход сохранён. Кнопка «Выйти» возвращает форму."
+    }
+  ]
+}

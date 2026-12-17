@@ -1,0 +1,33 @@
+name: QualityCheck browser QA
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browsers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm test
+      - run: npm run evidence
+      - name: Upload Playwright run and example client report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qualitycheck-browser-report
+          path: |
+            playwright-report/
+            test-results/results.json
+            docs/evidence/
+            docs/artifacts/
+          if-no-files-found: warn
+          retention-days: 14

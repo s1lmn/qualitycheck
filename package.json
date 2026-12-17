@@ -1,0 +1,18 @@
+{
+  "name": "qualitycheck-reservation-qa-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A self-contained QA audit of a fictional equipment reservation site",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "playwright test",
+    "evidence": "node scripts/evidence.mjs",
+    "report": "playwright show-report"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@axe-core/playwright": "4.14.1"
+  }
+}
